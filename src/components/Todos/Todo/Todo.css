@@ -1,0 +1,72 @@
+.todoBlock {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+
+  /* align-items: center; */
+
+  row-gap: 20px;
+
+  background-color: white;
+  color: black;
+
+  border: 1px solid rgb(128, 128, 128);
+  border-radius: 3px;
+
+  box-shadow: 0px 0px 40px rgba(255, 255, 255, 0.6);
+
+  padding: 10px;
+
+  text-align: left;
+}
+
+.finishedTodo {
+  background-color: rgba(255, 255, 255, 0);
+  color: rgb(168, 168, 168);
+
+  box-shadow: none;
+}
+
+.todoBlock p {
+  /* width: 100%; */
+  display: inline-block;
+  /* word-break: break-word; */
+}
+
+.todoIcon {
+  display: inline;
+  vertical-align: middle;
+  font-size: 1.2rem;
+  margin-right: 10px;
+}
+
+.todoControlIcon {
+  vertical-align: middle;
+  font-size: 1.2rem;
+  cursor: pointer;
+
+  transition: transform 0.4s ease;
+}
+
+.todoControlIcon:hover {
+  transform: scale(1.2);
+}
+
+.deleteTodoIcon {
+  margin-right: 10px;
+}
+
+.deleteTodoIcon:hover {
+  color: red;
+}
+
+.finishTodoIcon:hover {
+  color: green;
+}
+
+/* .todoLeftPart {
+} */
+
+.todoRightPart .todoControlIcon:nth-child(1) {
+  margin-right: 10px;
+}

@@ -1,0 +1,30 @@
+.todoController {
+  margin: 30px;
+}
+
+.deleteFinishedTodos,
+.resetAllTodos {
+  color: black;
+  background-color: rgb(238, 220, 185);
+
+  font-size: 1.2rem;
+
+  padding: 10px;
+  border-radius: 4px;
+
+  vertical-align: middle;
+  margin: 0 10px;
+
+  transition: transform 0.1s ease;
+}
+
+.deleteFinishedTodos:hover,
+.resetAllTodos:hover {
+  cursor: pointer;
+  background-color: rgb(222, 200, 165);
+}
+
+.deleteFinishedTodos:active,
+.resetAllTodos:active {
+  transform: translate(3px, 3px);
+}

@@ -1,0 +1,40 @@
+.todoForm {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.todoForm button {
+  background-color: rgb(238, 220, 185);
+  font-size: 1.1rem;
+
+  border: none;
+  border-radius: 5px;
+
+  padding: 10px;
+
+  transition: background-color 0.3s ease, transform 0.1s ease;
+}
+
+.todoForm button:hover {
+  cursor: pointer;
+  background-color: rgb(222, 200, 165);
+}
+
+.todoForm button:active {
+  transform: translate(3px, 3px);
+}
+
+.todoForm input {
+  font-size: 1rem;
+  padding: 7px;
+
+  border-radius: 5px;
+  border: 2px solid white;
+}
+
+.todoForm input:focus {
+  outline: none;
+  border: 2px solid #6c63ff;
+  box-shadow: 0 0 20px rgba(108, 99, 255, 0.7);
+}
